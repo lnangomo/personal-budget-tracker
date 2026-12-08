@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Budget Tracker</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="page-header">
+        <h1>My Budget Tracker</h1>
+        <p>Track your income and expenses in one place.</p>
+    </header>
+
+    <main>
+        <!-- Add Expense Section -->
+        <section class="expense-form">
+            <h2>Add Expense</h2>
+
+            <label for="expense-name">Expense Name:</label>
+            <input type="text" id="expense-name"
+                   placeholder="Enter expense name">
+
+            <label for="amount">Amount:</label>
+            <input type="number" id="amount"
+                   placeholder="Enter amount">
+
+            <label for="category">Category:</label>
+            <input type="text" id="category"
+                   placeholder="e.g. Food, Transport">
+
+            <button type="button">Add Expense</button>
+        </section>
+
+        <!-- Your Expenses Section -->
+        <section class="expenses-list">
+            <h2>Your Expenses</h2>
+            <p>No expenses yet. Your expenses will appear here.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Budget Tracker &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
